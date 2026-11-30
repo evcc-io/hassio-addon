@@ -9,7 +9,7 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Loadpoint UI: time-based values instead of session values for integrated devices (BC) (#35525)
 * MQTT: migrate to paho.golang (MQTT 5) (BC) (#36610)
 * SAJ H2: restore grid energy sum register, add single-phase option (BC) (#36064)
-* Server: reject cross-origin API and websocket requests (BC). Reverse proxies must forward the original `Host` header (Apache: `ProxyPreserveHost On`, nginx: `proxy_set_header Host $http_host;`). See [GHSA-whjp-9vmj-qjrc](https://github.com/evcc-io/evcc/security/advisories/GHSA-whjp-9vmj-qjrc)
+* Server: reject cross-origin API and websocket requests (BC). Reverse proxies must forward the original `Host` header (Apache: `ProxyPreserveHost On`, nginx: `proxy_set_header Host $host;`, with a non-default port `$host:$server_port`). See [GHSA-whjp-9vmj-qjrc](https://github.com/evcc-io/evcc/security/advisories/GHSA-whjp-9vmj-qjrc)
 * Sessions: editing and deleting sessions requires login (BC)
 * Sonnen: require minsoc of 0 or at least 5 (BC) (#36059)
 * Sungrow iHM: move curtailment to separate device (BC) (#35625)
@@ -196,8 +196,6 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * OCPP: fix remotestart master switch (#36614)
 * SofarSolar G3: fix 32-bit divide by zero (#36458)
 * SofarSolar G3: fix template overflow on 32-bit platforms (#36427)
-
-
 
 
 ## [0.319.1] - 2026-11-16
