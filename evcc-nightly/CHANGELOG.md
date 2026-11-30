@@ -2,6 +2,8 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* EEBus: make the device identity configurable for white label products (#36569)
+* Spotový Radar: hourly average from API, add CO₂ forecast template (#36718)
 * EEBus: publish grid meter as MGCP grid connection point (#36468)
 * Dimming: configurable residual power per device (#36466)
 * chore: fix GNU tr range in issue agent attachment fetch
