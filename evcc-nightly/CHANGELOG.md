@@ -2,6 +2,25 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Bender: fix detection with new firmware releases, update templates (#36692)
+* Tariffs: add EDF EJP (#36770)
+* EEBus: update to eebus-go v0.8.0 (#36771)
+* E3/DC: route RSCP library logs through evcc logger (#36750)
+* Luxtronik: reset boost mode on disable (#36629)
+* Onboarding: no setup wizard after failed startup (#36684)
+* fix: add missing protocols to tempsensor templates
+* TempSensor: new device class, loadpoint temperature override for heating devices (#33673)
+* Templates: protocols and cloud metadata (#36361)
+* Energy: stacked bars for consumption, treemap for groups (#36762)
+* Energy: name the average as savings reference (#36759)
+* Energyflow: hide battery grid charge limit in optimizer automatic mode (#36701)
+* UI: keep price and CO₂ values together with their unit (#36760)
+* Add Alpha ESS Smile-G3-EVCT11 (#36691)
+* chore: recommend nginx $host for reverse proxy Host header
+* EEBus: report failed current limit writes (#36743)
+* Forecast: publish solar timeseries separately from solar details (BC) (#36738)
+* Battery: expire external mode in the control loop (#36740)
+* chore: lock shard cache while iterating (#36741)
 * EEBus: make the device identity configurable for white label products (#36569)
 * Spotový Radar: hourly average from API, add CO₂ forecast template (#36718)
 * EEBus: publish grid meter as MGCP grid connection point (#36468)
@@ -20,6 +39,8 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Loadpoint UI: time-based values instead of session values for integrated devices (BC) (#35525)
 * MQTT: migrate to paho.golang (MQTT 5) (BC) (#36610)
 * SAJ H2: restore grid energy sum register, add single-phase option (BC) (#36064)
+* Server: reject cross-origin API and websocket requests (BC). Reverse proxies must forward the original `Host` header (Apache: `ProxyPreserveHost On`, nginx: `proxy_set_header Host $host;`, with a non-default port `$host:$server_port`). See [GHSA-whjp-9vmj-qjrc](https://github.com/evcc-io/evcc/security/advisories/GHSA-whjp-9vmj-qjrc)
+* Sessions: editing and deleting sessions requires login (BC)
 * Sonnen: require minsoc of 0 or at least 5 (BC) (#36059)
 * Sungrow iHM: move curtailment to separate device (BC) (#35625)
 * Tariffs (energyforecast.de): use API v2, respect profile costs and VAT (BC) (#36620)
@@ -114,8 +135,6 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Loadpoint: don't infer soc from energy when capacity is unknown (#36340)
 * Loadpoint: synchronize SoC estimator access (#35908)
 * MG: report wake-up errors (#36250)
-* Merge commit from fork
-* Merge commit from fork
 * Messenger (ntfy): log failed requests (#36182)
 * Meter (E3/DC): reject invalid port instead of silently connecting to 0 (#36425)
 * Meter (Hoymiles DTU): expose cache parameter (#36121)
@@ -207,7 +226,6 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * OCPP: fix remotestart master switch (#36614)
 * SofarSolar G3: fix 32-bit divide by zero (#36458)
 * SofarSolar G3: fix template overflow on 32-bit platforms (#36427)
-
 
 
 ## [0.319.1] - 2026-11-16
