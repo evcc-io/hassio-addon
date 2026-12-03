@@ -2,6 +2,12 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Polestar: remove mystar-v2 implementation (#36854)
+* MySkoda: use limit of the only saved location when current profile is missing (#36853)
+* Polestar: list vehicles via app backend (#36732)
+* OCPP: restore charging profile after reboot and ignore stopped transactions (#36806)
+* Time zone: UI helper for energy, sessions, optimizer (#36794)
+* Time zone: UI helper for plans, forecast, tariffs (#36793)
 * Tesla: report missing location scope only when the geofence needs it (#36826)
 * chore: add regression test for resume during pending disable (#36825)
 * MCP: use stateless streamable HTTP (#36824)
