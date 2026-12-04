@@ -2,6 +2,19 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Release: explain breaking changes in release notes (#36843)
+* Optimizer: set a default risk profile (#36879)
+* chore: run modernize through golangci-lint (#36888)
+* Optimizer: bridge plan gap at next slot's power (#36889)
+* chore: reduce dependency graph (#36886)
+* Solax: fix pv energy scale on Gen6 (#36070)
+* Tariff UI: clarify feed-in priority with always charge (#36873)
+* chore: persist stale bot state between runs (#36876)
+* OCPP: treat error codes as warnings unless Faulted (#36275)
+* OpenWB 2.0: Update secondary installation notes (#36862)
+* Revert "Forecast: publish solar timeseries separately from solar details (BC)" (#36869)
+* Plans: keep dates beyond 7 days selectable in static plan day dropdown (#36857)
+* Time zone: configurable in site settings (BC) (#36790)
 * Polestar: remove mystar-v2 implementation (#36854)
 * MySkoda: use limit of the only saved location when current profile is missing (#36853)
 * Polestar: list vehicles via app backend (#36732)
