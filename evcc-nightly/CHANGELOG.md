@@ -2,6 +2,8 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Demo: realistic year of energy and session history (#36893)
+* Sigenergy: add grid currents, voltages and phase powers (#36900)
 * Release: explain breaking changes in release notes (#36843)
 * Optimizer: set a default risk profile (#36879)
 * chore: run modernize through golangci-lint (#36888)
