@@ -2,6 +2,10 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* chore: no plan goal lookup for vehicle without capacity (#36922)
+* Optimizer: model vehicle without capacity by its energy plan (#36921)
+* Optimizer: hold planner-driven vehicle back for late charging (#36918)
+* Optimizer: cap fixed loadpoint demand at the grid import limit (#36899)
 * Demo: realistic year of energy and session history (#36893)
 * Sigenergy: add grid currents, voltages and phase powers (#36900)
 * Release: explain breaking changes in release notes (#36843)
