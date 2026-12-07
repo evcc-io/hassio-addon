@@ -2,6 +2,14 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Add ABL EVCC (#36712)
+* Makefile: run local vp via sh on Windows (#36912)
+* chore: e2e for late charging on UI loadpoint (#36953)
+* Loadpoint: keep plan strategy precondition across restart (#36947)
+* Meter (Victron): add grid energy totals (#36931)
+* Bump @intlify/core-base and vue-i18n (#36945)
+* Bump @intlify/shared and vue-i18n (#36944)
+* chore: run stale bot every 15 minutes on a GitHub runner (#36942)
 * chore: no plan goal lookup for vehicle without capacity (#36922)
 * Optimizer: model vehicle without capacity by its energy plan (#36921)
 * Optimizer: hold planner-driven vehicle back for late charging (#36918)
