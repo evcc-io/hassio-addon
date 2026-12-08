@@ -2,6 +2,12 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Amperfied: expose hardware current limits (#36980)
+* Heating: add staged heater (up to three relays as one heating rod) (#36287)
+* Fix typos in protocol and sponsor token messages (#36977)
+* Energy: center the price line's hover dot on its slot (#36975)
+* HEMS (EEBus): start with failsafe limits when the Energy Guard is off… (#36961)
+* Config UI: show time zone warning on general section in mobile navigation (#36952)
 * Add ABL EVCC (#36712)
 * Makefile: run local vp via sh on Windows (#36912)
 * chore: e2e for late charging on UI loadpoint (#36953)
