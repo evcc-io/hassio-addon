@@ -2,6 +2,20 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* solplanet-ai-dongle: add watchdog for battery control (#36251)
+* Spotový Radar: add Poland (PSE RCE, PLN) (#36951)
+* Templates: discovery hints from collection issue (#36969)
+* HEMS: test that a denied EEBus limit leaves the deactivation stated (#37000)
+* HEMS: check the range of the EEBus failsafe duration minimum (#36570)
+* Enphase: fix pv voltages and currents without production meter (#36983)
+* Charging plan: move optimizer hint to optimization setting (#36993)
+* chore: let Claude label and review pull requests from forks (#36999)
+* HEMS: state EEBus limits as deactivated on expiry, in failsafe and autonomous (#36571)
+* HEMS: start EEBus in init without waiting for the Energy Guard (#36568)
+* Soluxion HEMS Plus: add FNN contact and EEBus templates (#36935)
+* HEMS: evaluate EEBus limits in init and failsafe only after a heartbeat (#36566)
+* Battery: warn when capacity is missing (#36988)
+* Battery UI: align date select with the current point in the chart (#36992)
 * Amperfied: expose hardware current limits (#36980)
 * Heating: add staged heater (up to three relays as one heating rod) (#36287)
 * Fix typos in protocol and sponsor token messages (#36977)
