@@ -2,6 +2,12 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Soluxion HEMS Plus: S1/S2 no longer need W3 (#37029)
+* FNN: evaluate S1/S2 without W3 (#36959)
+* chore: fix plan test failing in the first minute of the day (#37023)
+* EEBus: tell a silent remote apart from a missing use case (#37025)
+* Add Switchsockets (SONOFF Pro-2GSP/SONOFF Pro-4GSP): add template (#37013)
+* EVSE Master: sum power over phases for 3p charging (#37011)
 * solplanet-ai-dongle: add watchdog for battery control (#36251)
 * Spotový Radar: add Poland (PSE RCE, PLN) (#36951)
 * Templates: discovery hints from collection issue (#36969)
