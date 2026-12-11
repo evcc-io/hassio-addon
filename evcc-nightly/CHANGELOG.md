@@ -2,6 +2,13 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Fritz smarthome: use meter reading for total energy (BC) (#37052)
+* Meter (SolarEdge Hybrid): respect maxchargepower when charging from grid (#36955)
+* Loadpoint: ignore charger energy while disconnected (#37043)
+* Bluelink: log in again when token refresh is rejected (#36907)
+* Battery: respect circuit power limit for grid charging (#34401)
+* Energy: price battery discharge at its charging cost (#36938)
+* White-label: proxy a local web service under /ext/ (#36974)
 * Soluxion HEMS Plus: S1/S2 no longer need W3 (#37029)
 * FNN: evaluate S1/S2 without W3 (#36959)
 * chore: fix plan test failing in the first minute of the day (#37023)
