@@ -2,6 +2,14 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Add dynamic tariffs from www.aew.ch starting at 1.1.2027 (#37037)
+* KACO NH3: configure battery power limits (#36278)
+* Optimizer: exclude absent and outlier days from the home profile (#34935)
+* CI: authenticate Claude via workload identity federation (#37070)
+* Energy: split overview production by attributed flows (#37034)
+* Site: replace green share by autarky (BC) (#37040)
+* Battery Page: show the price, CO₂ and solar share of the stored energy (#37039)
+* Tesla: add Fleet API onboarding via remote access  (#33285)
 * Fritz smarthome: use meter reading for total energy (BC) (#37052)
 * Meter (SolarEdge Hybrid): respect maxchargepower when charging from grid (#36955)
 * Loadpoint: ignore charger energy while disconnected (#37043)
