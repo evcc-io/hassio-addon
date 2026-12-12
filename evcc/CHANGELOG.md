@@ -11,6 +11,22 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Site: replace green share by autarky (BC) (#37040)
 * Time zone: configurable in site settings (BC) (#36790)
 * ioBroker.bmw: switch to rest-api and add geofencing (BC) (#37084)
+#### What it means for you
+
+Most users can update without doing anything. The changes to look at are the new time zone setting, which affects repeating charging plans, and the Fritz smarthome, ioBroker BMW and EEBus grid operator changes if you use them.
+
+**Could affect anyone**
+
+- **Time zone:** evcc now has its own time zone in the site settings. The UI shows all times in that time zone, not the one of your browser. Repeating charging plans also run in it. The default is the system time zone, and Docker without `TZ` uses `Europe/Berlin`. If your system runs on UTC or you created plans from a browser in another time zone, set the time zone in the site settings, restart evcc and check the times of your repeating plans. Until a time zone is set, the UI marks it when your browser differs. API users: the per-plan `tz` is ignored and no longer returned, and `time` counts in the instance time zone. (#36790)
+- **Autarky replaces green share:** The values `greenShareHome` and `greenShareLoadpoints` are now called `autarkyHome` and `autarkyLoadpoints` in the API, websocket and MQTT. Only if you use these values in your own integrations, rename them. With a battery charged from the grid, new sessions show a lower solar share and a higher price and CO₂. Existing sessions keep their values. The "Solar share" tile in the community footer is now "Self-sufficiency". (#37040)
+- **Forecast:** An earlier change to the solar forecast layout was reverted before it appeared in any release. Nothing changes for you and no action is needed. (#36738, #36869)
+
+**Only if you use the device, tariff or feature**
+
+- **Fritz smarthome meters:** The total energy now comes from the real meter reading of the device and no longer from the energy of the current month. Expect different total energy values after the update. A FRITZ!Smart Energy 250 without a meter PIN (reduced resolution) no longer reports a total energy. Its energy is calculated from the power instead and a saved meter reading is dropped. (#37052)
+- **ioBroker BMW vehicle:** The template now uses the ioBroker `rest-api` adapter instead of the deprecated `simple-api` adapter. Install `rest-api` on your ioBroker, check the URL and port, and set the new option for web extension if you get 404 errors. A user and password for basic authentication are optional. (#37084)
+- **EEBus grid operator control (FNN and HEMS Pro):** The failsafe limits for consumption and production are now required fields in the templates. Enter both values in your configuration. Without them, the failsafe lifts the limit. (#36803)
+
 ### New Features 💫
 * Add ABL EVCC (#36712)
 * Add Alpha ESS Smile-G3-EVCT11 (#36691)
@@ -122,6 +138,7 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Fix typos in protocol and sponsor token messages (#36977)
 * Solax: fix pv energy scale on Gen6 (#36070)
 * fix: add missing protocols to tempsensor templates
+
 
 
 
