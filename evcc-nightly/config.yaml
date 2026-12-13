@@ -1,6 +1,6 @@
 ---
 name: evcc (nightly)
-version: nightly.20261212-886a0c4
+version: nightly.20261213-73eafda
 slug: evcc-nightly
 description: Nightly build. smart charging | open source energy management
 url: https://github.com/evcc-io/evcc
