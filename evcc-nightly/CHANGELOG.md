@@ -2,6 +2,11 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Raedian: align with ABB driver, add status reason (BC) (#37126)
+* ABB: add status reason, read enabled from current limit readback (#37125)
+* Add smart-me Telstar and Kamstrup module (#37132)
+* Tuya dé: report power and currents only while charging (#37119)
+* go-e Controller: add phase currents, powers and voltages (#37131)
 * MQTT: stop restoring subscriptions on connection loss errors (#37103)
 
 ## [0.321.0] - 2026-12-12
