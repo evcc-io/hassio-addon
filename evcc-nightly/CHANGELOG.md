@@ -2,6 +2,19 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* UI: compact header and tab bar on phones in landscape (#37157)
+* Optimizer: one plan card with prices, single timeline table (#37160)
+* Pracht Alpha: do not write total current limit (#37021)
+* Trydan: disable dynamic power control on firmware 2.5.2 (#37106)
+* Tuya dé: warn when metrics freeze while charging (#37148)
+* Tuya dé: use installation limit as maximum current (#37150)
+* FoxESS Avocado: read grid import energy from grid consumption register (#37155)
+* OCPP forwarder: add services with an access mode (#34832)
+* Metrics: read flow slots month by month to bound sort memory (#37110)
+* Charger (EEBus OHPCF): abort a scheduled process instead of pausing it (#37141)
+* Vehicle (Mercedes): switch to vehicle status updates (#37136)
+* Site: only start charging off the battery while the battery buffer is usable (#34236)
+* chore: update aedes to 2.1.0 (#37145)
 * Raedian: align with ABB driver, add status reason (BC) (#37126)
 * ABB: add status reason, read enabled from current limit readback (#37125)
 * Add smart-me Telstar and Kamstrup module (#37132)
