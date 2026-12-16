@@ -2,6 +2,9 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Logs: keep filters on one row on landscape phones (#37170)
+* Loadpoint: do not hold back always charge for late charging (#37168)
+* Battery buffer: only sustain sessions evcc enabled (#37165)
 * UI: compact header and tab bar on phones in landscape (#37157)
 * Optimizer: one plan card with prices, single timeline table (#37160)
 * Pracht Alpha: do not write total current limit (#37021)
