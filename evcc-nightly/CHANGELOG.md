@@ -2,6 +2,15 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* EEBus: NACK activated LPP limits without production nominal max (#37208)
+* EEBus: rejected limit after heartbeat leads to unlimited/controlled (#37206)
+* EEBus: send MGCP total feed-in energy negative (#37207)
+* Vehicle (Mercedes): pause push api after rate limit (#37180)
+* EEBus: separate LPC and LPP state machines (#37201)
+* chore: mark fulfilled EEBus LPP requirements in code comments (#37192)
+* chore: mark fulfilled requirements in code comments (#37191)
+* chore: mark fulfilled EEBus LPC requirements in code comments (#37193)
+* chore: mark fulfilled MGCP requirements in code comments (#37190)
 * Logs: keep filters on one row on landscape phones (#37170)
 * Loadpoint: do not hold back always charge for late charging (#37168)
 * Battery buffer: only sustain sessions evcc enabled (#37165)
