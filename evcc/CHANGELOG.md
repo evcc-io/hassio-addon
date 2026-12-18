@@ -2,6 +2,14 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [0.321.1] - 2026-12-18
 
+## Changelog
+### Other Changes ☀️
+* Circuit: time out phase currents on power read failure (#37225)
+* Vehicle (Subaru): update API headers and client version (#37279)
+* Zaptec: use documented token endpoint instead of OIDC discovery (#37278)
+### Bug Fixes 🐞
+* EU Data Act: fix login after identity kit 2.0 change (#37281)
+
 
 
 ## [0.321.0] - 2026-12-12
