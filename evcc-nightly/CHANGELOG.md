@@ -2,6 +2,17 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Toyota: fix 403 Forbidden (new required API headers) (#37248)
+* Metrics: ignore implausible meter total jumps (#37246)
+* EEBus: don't apply defaulted fields of partial limit writes (#37202)
+* Loadpoint: reset PV countdown on vehicle disconnect (#37172)
+* Meter (Tesla Powerwall): use pypowerwall-server cloud energy only when active (#36199)
+* Optimizer: wait for first vehicle soc read after connect (#37239)
+* HTTP: map known errors from pipeline output on success responses (#37231)
+* Optimizer: raise vehicle limit to planner plan goal (#37230)
+* Fix phase scale-down deadlock with solarShare < 100% (#37221)
+* Circuit: time out phase currents on power read failure (#37224)
+* Loadpoint: count session energy from charger enable (#37045)
 * EEBus: NACK activated LPP limits without production nominal max (#37208)
 * EEBus: rejected limit after heartbeat leads to unlimited/controlled (#37206)
 * EEBus: send MGCP total feed-in energy negative (#37207)
