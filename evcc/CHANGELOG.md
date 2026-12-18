@@ -1,5 +1,9 @@
 Full release details: https://github.com/evcc-io/evcc/releases
 
+## [0.321.1] - 2026-12-18
+
+
+
 ## [0.321.0] - 2026-12-12
 
 ## Changelog
