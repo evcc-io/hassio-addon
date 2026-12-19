@@ -2,6 +2,30 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Optimizer: skip sponsor check for self-hosted instances (#37274)
+* Optimizer: add partial surplus regime (#37049)
+* Sigenergy EVDC: sync disabled state while no vehicle is connected (#37286)
+* Circuit: limit grid import to the month's 15-min peak (#35251)
+* Planner: respect parent circuit and HEMS limits in plan duration (#35017)
+* Vehicle (EU Data Act): read range from battery_state_report.cruising_ranges (#37306)
+* Battery: add separate grid charge power (#37300)
+* Battery: allow grid charging exempt from load management (#37301)
+* EVBox Elvi: clarify integrated meter option (#37296)
+* Add Schneider EVlink G4 Smart (#36005)
+* Schneider EVlink Pro: fix unlimited setpoint handling, remove charge duration (#37205)
+* Add Ulartec Policharger 8.1 series (#36960)
+* chore: allow connection duration to start counting at transaction start (#37292)
+* OpenDTU: read max AC power from device (#37288)
+* Loadpoint: ignore charger session values before transaction start (#37272)
+* OCPP: add meterStart to session-relative energy register (#37267)
+* chore: define session semantics of charger energy and duration (#37271)
+* Vehicle (EU Data Act): read soc from nested battery_level_HV field (#37268)
+* Skoda: deprecate template (#37282)
+* EU Data Act: fix login after identity kit 2.0 change (#37280)
+* Energy UI: open day picker on desktop click (#37277)
+* Zaptec: use documented token endpoint instead of OIDC discovery (#37276)
+* Vehicle (Subaru): update API headers and client version (#37259)
+* Tariff: list real countries instead of EU (#37241)
 * Toyota: fix 403 Forbidden (new required API headers) (#37248)
 * Metrics: ignore implausible meter total jumps (#37246)
 * EEBus: don't apply defaulted fields of partial limit writes (#37202)
@@ -44,6 +68,18 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Tuya dé: report power and currents only while charging (#37119)
 * go-e Controller: add phase currents, powers and voltages (#37131)
 * MQTT: stop restoring subscriptions on connection loss errors (#37103)
+
+## [0.321.1] - 2026-12-18
+
+## Changelog
+### Other Changes ☀️
+* Circuit: time out phase currents on power read failure (#37225)
+* Vehicle (Subaru): update API headers and client version (#37279)
+* Zaptec: use documented token endpoint instead of OIDC discovery (#37278)
+### Bug Fixes 🐞
+* EU Data Act: fix login after identity kit 2.0 change (#37281)
+
+
 
 ## [0.321.0] - 2026-12-12
 
