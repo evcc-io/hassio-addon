@@ -2,6 +2,10 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Tesla: treat battery heating as active climater (#37240)
+* Grid peak: update after meters, keep peaks on query error, publish active target (#37307)
+* Optimizer: reject solar forecasts above 1 MW and invalid export limits (#37309)
+* Battery: don't start grid charging while a loadpoint switches phases (#37310)
 * Optimizer: skip sponsor check for self-hosted instances (#37274)
 * Optimizer: add partial surplus regime (#37049)
 * Sigenergy EVDC: sync disabled state while no vehicle is connected (#37286)
