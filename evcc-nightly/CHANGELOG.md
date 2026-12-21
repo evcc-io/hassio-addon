@@ -2,6 +2,21 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Easee (OCPP): add meter capability
+* Easee: Local OCPP - add optional cloud API based phase switching (#37151)
+* PSA: increase api timeout to 30s (#37343)
+* Nexblue: use dynamic current limit (#36898)
+* Policharger: volatile setpoint, 14 A start threshold, PV management check (#37295)
+* Sigenergy: add curtailment device (#36752)
+* Meter: remove curtailment in favour of curtailer devices (BC) (#36772)
+* Vehicle (Jeep): add Jeep 2.0 app via the Stellantis SSDP cloud (#37187)
+* EEBus: release devices on context end instead of revoking trust (#36998)
+* SunSpec: refresh battery mode and curtailment via watchdog (#37328)
+* Volvo Connected: document "Remember me" instead of 7-day re-login (#37339)
+* Tariff: add Hungary, Slovenia and Croatia to Energy Price Forecast (#37334)
+* PSA: fix swapped position coordinates (#37324)
+* Vehicle (Fiat): refresh credentials before expiry (#37323)
+* Site: location for vehicle detection (#37247)
 * Tesla: treat battery heating as active climater (#37240)
 * Grid peak: update after meters, keep peaks on query error, publish active target (#37307)
 * Optimizer: reject solar forecasts above 1 MW and invalid export limits (#37309)
