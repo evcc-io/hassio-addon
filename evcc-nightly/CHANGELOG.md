@@ -2,6 +2,15 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Huawei SCharger: deprecate template instead of removing it (#37385)
+* Huawei SCharger: remove unsupported template (BC) (#37382)
+* FoxESS C-Series: support both connectors (#36419)
+* Plugin: add fallback source for device-provided defaults (#36548)
+* Energy: forecast accuracy as overlap of forecast and production (#37173)
+* AlphaESS: add holdcharge and discharge battery modes (#36892)
+* chore: update npm dependencies (#37362)
+* Backup: encrypt backup file with a password (#37352)
+* FoxESS H3-Pro/Smart: add curtailment device (#36751)
 * Easee (OCPP): add meter capability
 * Easee: Local OCPP - add optional cloud API based phase switching (#37151)
 * PSA: increase api timeout to 30s (#37343)
