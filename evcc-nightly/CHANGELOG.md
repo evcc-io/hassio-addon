@@ -2,6 +2,9 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Add TIMXON charger (Modbus) (#37059)
+* aa55udp: add configurable timeout (#37436)
+* Merged tariff: use secondary if primary is unavailable at startup (#37451)
 * SolarEdge Hybrid: add 2nd battery and gridchargepower, read minsoc and capacity from device (#37432)
 * Add SolarEdge Nexis (no battery control) (#37002)
 * Sungrow-hybrid: add gridchargeexempt (#37416)
