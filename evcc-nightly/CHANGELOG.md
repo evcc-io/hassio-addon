@@ -2,6 +2,16 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Vehicle (Jeep 2.0): fix wake-up request, keep VIN out of errors (#37444)
+* Planner, Optimizer: keep using outdated rates while they last (#37481)
+* abl-evcc charger: allow id 0 (#37477)
+* Shelly: add missing products incl. Pro 4PM (#37480)
+* ABL EVCC: add serial port support (#37472)
+* Tessie: cache vehicle state request (#37471)
+* Tessie charger: cache state and location requests (#37473)
+* Tariffs: share price request between grid and feed-in (#37470)
+* Templates: allow overriding param defaults by name suffix (#37450)
+* Pushover: add optional link and link title (#37460)
 * Add TIMXON charger (Modbus) (#37059)
 * aa55udp: add configurable timeout (#37436)
 * Merged tariff: use secondary if primary is unavailable at startup (#37451)
