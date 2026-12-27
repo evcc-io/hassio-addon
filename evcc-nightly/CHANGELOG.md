@@ -2,6 +2,10 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* ABL: add additional states (#37463)
+* Add Qcells EDRIVE G2 (#37491)
+* CHARX: support unknown meter types (#37509)
+* Alphatec: fix status (#37507)
 * Vehicle (Jeep 2.0): fix wake-up request, keep VIN out of errors (#37444)
 * Planner, Optimizer: keep using outdated rates while they last (#37481)
 * abl-evcc charger: allow id 0 (#37477)
