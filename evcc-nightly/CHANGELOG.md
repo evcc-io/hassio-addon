@@ -2,6 +2,9 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Circuit: apply limits when the grid meter fails (#37483)
+* KACO NH3: fix battery modes (#37500)
+* Vehicle (Smart): rename product label to Hello smart (#37505)
 * ABL: add additional states (#37463)
 * Add Qcells EDRIVE G2 (#37491)
 * CHARX: support unknown meter types (#37509)
