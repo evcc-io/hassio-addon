@@ -2,6 +2,18 @@ Full release details: https://github.com/evcc-io/evcc/releases
 
 ## [unreleased]
 
+* Battery: use gridchargepower for grid charging (#37468)
+* Hybrid templates: use param default for rated power (#37531)
+* Templates: append to general param help (#37469)
+* Templates: support SMA Speedwire as param default (#37541)
+* Plugin: replace fallback source with default and write sources (param default) (#37532)
+* CI: four balanced integration shards on 16 CPU runners (#37550)
+* Templates: declare device default once per param (#37529)
+* Templates: validate numeric param values (BC) (#37546)
+* CI: run integration result job on a GitHub runner (#37551)
+* Templates: add missing numeric param types (BC) (#37545)
+* Forecast: solar energy for every forecast day (BC) (#37050)
+* Forecast: publish solar timeseries separately from solar details (BC) (#36875)
 * Circuit: apply limits when the grid meter fails (#37483)
 * KACO NH3: fix battery modes (#37500)
 * Vehicle (Smart): rename product label to Hello smart (#37505)
