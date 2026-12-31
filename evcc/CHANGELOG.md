@@ -16,6 +16,27 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Tariff zones: apply the last matching zone (BC) (#37424)
 * Templates: add missing numeric param types (BC) (#37545)
 * Templates: validate numeric param values (BC) (#37546)
+#### What it means for you
+
+Most users can update without doing anything. Look closer if you use fixed price zones, curtailment, a Deye, FoxESS, Sungrow iHM, Raedian or Huawei SCharger device, or read the solar forecast through the API, MQTT or the mobile app.
+
+**Could affect anyone**
+
+- **Fixed tariff price zones:** if your zones overlap, the last zone in your list now applies. Before, evcc picked by start hour, so with `17-20: 0.40` followed by `6-22: 0.30` the price at 18:00 changes from 0.40 to 0.30. List broad zones first and exceptions last. Zones that do not overlap are not affected (#37424)
+- **Device configuration values:** a number field such as `maxdischargecurrent` that holds text like `50 A` now stops that device from starting, with an error naming the value. Before, evcc silently used 0. Correct the value in the device settings and enter only the number (#37546)
+- **Device templates:** battery current settings (`maxdischargecurrent`, `maxchargecurrent`, `gridchargecurrent`) are now number fields with the unit A in the UI and only offered for the battery usage. Some other settings (`scale`, `energyscale`) are now numbers too. Check that your values are plain numbers (#37545)
+
+**Only if you use the device, tariff or feature**
+
+- **Curtailment of PV meters:** PV meters no longer limit production. If you use curtailment, add a curtailer device with the matching template and assign it to the site, otherwise curtailment stops without an error. Custom meters with `curtail` or `curtailed` no longer start, move these settings to a `custom` curtailer. The `curtailable` option of the demo meter is ignored, use the demo curtailer. SolarEdge hybrid users can use the existing `solaredge` curtailer (#36772)
+- **Deye 3-phase hybrid:** grid charging now works through the inverter's time of use programs. In `normal` and `holddischarge` mode evcc no longer enables time of use or grid charging, so the minimum SoC only takes effect after `charge` was used once. After `charge`, time of use and grid charging stay enabled, so the battery may charge from the grid up to the minimum SoC. Check this on your inverter after the update (#37517)
+- **FoxESS H3, H3 Smart and Avocado:** evcc no longer writes the battery SoC limits to the inverter. Limits set in the FoxESS app or on the inverter stay as they are. If you relied on evcc to set them, set them on the inverter once. `minsoc` and `maxsoc` in evcc should match the device. On H3 Smart, if you update while holding, reset the reserve on the inverter once (#37565)
+- **Sungrow iHM:** the template now only works as a grid meter. If you used the iHM for `pv` or `battery`, remove these meters and connect the inverters directly, with the Sungrow SH Series Hybrid Inverter template (PV and battery) or the SG Series Inverter template (PV). The iHM grid meter needs no change (#34083)
+- **Huawei SCharger:** the `ocpp-huawei` template is removed because the charger does not implement OCPP correctly. Existing configurations with it no longer load. The generic `ocpp` template can still be used, without support (#37382)
+- **Raedian charger:** the driver now follows the ABB Terra AC driver and requires sponsorship, like ABB. It also shows "waiting for authorization" and reports a paused charger correctly. Without sponsorship the charger will no longer work (#37126)
+- **Solar forecast API, MQTT and WebSocket:** this affects you only if you have your own integration or an older app reading the forecast. `forecast.solar` is now the list of values over time, and the daily values moved to `forecast.solarDetails`, in a list `days` (today is the first entry) instead of `today`, `tomorrow` and `dayAfterTomorrow`. The MQTT topics are `evcc/site/forecast/solar` and `evcc/site/forecast/solarDetails`. Adjust your integration or update the app (#36875, #37050)
+- **Adjusted solar forecast:** with forecast adjustment enabled, the forecast values are now already corrected by evcc. If your integration applied `scale` itself, remove that step, otherwise the correction is applied twice. `scale` is still published for display only (#37718)
+
 ### New Features 💫
 * ABB: add status reason, read enabled from current limit readback (#37125)
 * ABL EVCC: add serial port support (#37472)
@@ -223,6 +244,7 @@ Full release details: https://github.com/evcc-io/evcc/releases
 * Tests: fix request races in network and location tests (#37689)
 * Toyota: fix 403 Forbidden (new required API headers) (#37248)
 * Vehicle (Jeep 2.0): fix wake-up request, keep VIN out of errors (#37444)
+
 
 
 
